@@ -1,0 +1,48 @@
+function nestFunction(param){
+
+     let number = 7
+    function add(paramOne){
+        let sum = number + paramOne
+        return sum
+    }
+
+    function substract (paramTwo){
+        let difference = number - paramTwo
+
+        return difference
+    }
+
+    function multiply (paramThree){
+        let product = number * paramThree
+        return product
+    }
+
+    return{
+        sum:add(param),
+        difference: substract(param),
+        product: multiply(param)
+
+    }
+}
+
+// function as an argument
+
+let numbers = [2,3,4,5,6,8];
+
+function manipulateArray(array,callBackFunction){
+    return callBackFunction(array)
+}
+
+function getEvenNumbers(numbers){
+    let newArray = [];
+    for(let number of numbers){
+        if(number % 2 === 0){
+            newArray.push(number)
+        }
+    }
+    return newArray
+}
+
+manipulateArray(numbers,getEvenNumbers)
+
+addEventListener()

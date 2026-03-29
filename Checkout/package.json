@@ -1,0 +1,26 @@
+{
+  "name": "mr-chinedu",
+  "version": "1.0.0",
+  "description": "",
+  "main": "myTesting.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Alimzy/Mr-Chinedu.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Alimzy/Mr-Chinedu/issues"
+  },
+  "homepage": "https://github.com/Alimzy/Mr-Chinedu#readme",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  },
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
